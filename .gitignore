@@ -1,0 +1,15 @@
+# Private signing keys - NEVER commit!
+*.pem
+*.key
+*.p12
+*.jks
+*.pfx
+*private*
+.env
+.env.*
+
+# OS & build temp
+.DS_Store
+Thumbs.db
+node_modules/
+*.log

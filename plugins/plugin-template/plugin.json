@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "my-custom-source",
+  "name": "自定义音源插件模板",
+  "version": "1.0.0",
+  "apiVersion": "1.0",
+  "minHostVersion": "1.0.0",
+  "entry": "src/main.js",
+  "publisher": "AuraSound",
+  "description": "复制本目录并修改 plugin.json 与 src/main.js，运行 scripts/pack-and-sign.mjs 即可打包签名发布到你的 GitHub 仓库。",
+  "capabilities": [
+    "searchSongs",
+    "resolveStream",
+    "lyrics"
+  ],
+  "permissions": [
+    "network"
+  ],
+  "networkDomains": [
+    "*"
+  ],
+  "networkMethods": [
+    "GET",
+    "POST"
+  ]
+}

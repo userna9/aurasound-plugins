@@ -1,0 +1,21 @@
+name: Daily Plugin Health Check
+
+on:
+  schedule:
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+
+jobs:
+  health-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Verify catalog URLs, SHA-256 manifests, and P-256 signatures
+        run: node scripts/health-check.mjs --remote

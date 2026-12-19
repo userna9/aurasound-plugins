@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "subsonic-navidrome",
+  "name": "Navidrome / Subsonic 私人曲库",
+  "version": "1.0.0",
+  "apiVersion": "1.0",
+  "minHostVersion": "1.0.0",
+  "entry": "src/main.js",
+  "publisher": "AuraSound",
+  "description": "连接自托管 Navidrome / Subsonic / Airsonic / Gonic 私人无损音乐服务器，支持搜索、播放、同步歌词、歌单与最近播放。登录格式：服务器地址|用户名|密码（例如 https://music.example.com|alice|yourpass）。",
+  "capabilities": [
+    "searchSongs",
+    "resolveStream",
+    "lyrics",
+    "account",
+    "login",
+    "userPlaylists",
+    "playlistDetails",
+    "recent"
+  ],
+  "permissions": [
+    "network",
+    "credentials"
+  ],
+  "networkDomains": [
+    "*"
+  ],
+  "networkMethods": [
+    "GET",
+    "POST"
+  ]
+}

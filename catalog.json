@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "name": "AuraSound 独立音源插件目录",
+  "owner": "userna9",
+  "updatedAt": "2026-12-19",
+  "entries": [
+    {
+      "id": "subsonic-navidrome",
+      "name": "Navidrome / Subsonic 私人曲库",
+      "description": "自托管无损音乐服务器插件（兼容 Navidrome / Subsonic / Airsonic / Gonic），连接你自己的 NAS 或服务器，永久自主不受第三方平台接口变动影响。",
+      "repo": "userna9/aurasound-plugins",
+      "publisherKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEDYiJXdnu2LG+r8hsPcjehzleb1AWoS34X9/JBepmuTVhlw6W7j52xo/FQ36dUebZRyheUvy4PN/E+WyRxyFt2A==",
+      "latestVersion": "1.0.0",
+      "assetName": "subsonic-navidrome-1.0.0.qplug",
+      "downloadUrl": "https://raw.githubusercontent.com/userna9/aurasound-plugins/main/dist/subsonic-navidrome-1.0.0.qplug"
+    }
+  ]
+}
