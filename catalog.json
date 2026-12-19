@@ -12,7 +12,8 @@
       "publisherKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEDYiJXdnu2LG+r8hsPcjehzleb1AWoS34X9/JBepmuTVhlw6W7j52xo/FQ36dUebZRyheUvy4PN/E+WyRxyFt2A==",
       "latestVersion": "1.0.0",
       "assetName": "subsonic-navidrome-1.0.0.qplug",
-      "downloadUrl": "https://raw.githubusercontent.com/userna9/aurasound-plugins/main/dist/subsonic-navidrome-1.0.0.qplug"
+      "downloadUrl": "https://cdn.jsdelivr.net/gh/userna9/aurasound-plugins@main/dist/subsonic-navidrome-1.0.0.qplug",
+      "rawUrl": "https://raw.githubusercontent.com/userna9/aurasound-plugins/main/dist/subsonic-navidrome-1.0.0.qplug"
     }
   ]
 }
